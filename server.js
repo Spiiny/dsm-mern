@@ -16,7 +16,7 @@ connectDB();
 const app = express();
 
 app.use(cors({
-    origin: ['http://localhost:5173', 'https://dsm-mern-1.onrender.com'],
+    origin: ['http://localhost:5173', 'https://dsm-mern-1.onrender.com', 'https://magical-syrniki-e423dd.netlify.app'],
     credentials: true
 }));
 app.use(express.json());
